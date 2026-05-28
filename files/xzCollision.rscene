@@ -1,0 +1,1407 @@
+{
+"ambientIntensity": 1,
+"csmSplitFactor": 4,
+"gameObjects": [
+	{
+		"childrenIds": [],
+		"components": [
+			{
+				"class": "ParticleSystem3D",
+				"collision": {
+					"bounce": 0.5,
+					"dampen": 0,
+					"enabled": true,
+					"lifetimeLoss": 0,
+					"maxCollisionShapes": 256,
+					"minKillSpeed": 0,
+					"mode": "WORLD_PHYSICS",
+					"planes": [],
+					"quality": "HIGH",
+					"radiusScale": 1
+				},
+				"colorOverLifetime": {
+					"color": {
+						"colorMax": {
+							"a": 1,
+							"b": 0,
+							"g": 0,
+							"r": 1
+						},
+						"colorMin": {
+							"a": 1,
+							"b": 0,
+							"g": 0,
+							"r": 1
+						},
+						"gradient": [
+							{
+								"time": 0,
+								"value": {
+									"class": "com.badlogic.gdx.graphics.Color",
+									"a": 1,
+									"b": 0,
+									"g": 0.7490196,
+									"r": 1
+								}
+							},
+							{
+								"time": 0.3,
+								"value": {
+									"class": "com.badlogic.gdx.graphics.Color",
+									"a": 1,
+									"b": 0,
+									"g": 0.2509804,
+									"r": 1
+								}
+							},
+							{
+								"time": 0.7,
+								"value": {
+									"class": "com.badlogic.gdx.graphics.Color",
+									"a": 1,
+									"b": 0.6392157,
+									"g": 0.6392157,
+									"r": 0.6392157
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "com.badlogic.gdx.graphics.Color",
+									"a": 0,
+									"b": 0.6392157,
+									"g": 0.6392157,
+									"r": 0.6392157
+								}
+							}
+						],
+						"gradientMin": [],
+						"mode": "GRADIENT"
+					},
+					"enabled": true
+				},
+				"duration": 1.5,
+				"emission": {
+					"bursts": [
+						{
+							"count": {
+								"constantMax": 200,
+								"constantMin": 200,
+								"curve": [],
+								"curveMin": [],
+								"mode": "CONSTANT",
+								"multiplier": 1
+							},
+							"cycles": 1,
+							"interval": 0.01,
+							"probability": 1,
+							"time": 0
+						}
+					],
+					"enabled": true,
+					"rateOverDistance": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [
+							{
+								"time": 0,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 0
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 0
+								}
+							}
+						],
+						"curveMin": [],
+						"mode": "CURVE",
+						"multiplier": 0
+					},
+					"rateOverTime": {
+						"constantMax": 10,
+						"constantMin": 10,
+						"curve": [
+							{
+								"time": 0,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 10
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 10
+								}
+							}
+						],
+						"curveMin": [],
+						"mode": "CURVE",
+						"multiplier": 0
+					}
+				},
+				"flipRotation": 0,
+				"forceOverLifetime": {
+					"enabled": false,
+					"space": "WORLD",
+					"x": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [
+							{
+								"time": 0,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 0
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "java.lang.Float",
+									"value": -0.0024444833
+								}
+							}
+						],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"y": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"z": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					}
+				},
+				"gravityModifier": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [
+						{
+							"time": 0,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 1.1
+							}
+						},
+						{
+							"time": 1,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 1.1
+							}
+						}
+					],
+					"curveMin": [],
+					"mode": "CURVE",
+					"multiplier": -0.3
+				},
+				"isPlaying": true,
+				"looping": false,
+				"maxParticles": 1000,
+				"noise": {
+					"damping": true,
+					"enabled": true,
+					"frequency": 0.5,
+					"octaves": 1,
+					"remapCurve": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"remapEnabled": false,
+					"scrollSpeed": 0,
+					"separateAxes": false,
+					"strength": 1,
+					"strengthX": 1,
+					"strengthY": 1,
+					"strengthZ": 1
+				},
+				"prewarm": false,
+				"randomSeed": 0,
+				"renderer": {
+					"castShadows": false,
+					"isAdditive": false,
+					"lengthScale": 2,
+					"maxParticleSize": 0.5,
+					"meshPath": null,
+					"minParticleSize": 0,
+					"receiveShadows": false,
+					"renderMode": "MESH",
+					"sortMode": 1,
+					"speedScale": 0,
+					"texturePath": null
+				},
+				"rotationOverLifetime": {
+					"angularVelocity": {
+						"constantMax": 45,
+						"constantMin": 45,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"angularVelocityX": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"angularVelocityY": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"angularVelocityZ": {
+						"constantMax": 45,
+						"constantMin": 45,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"enabled": false,
+					"separateAxes": false
+				},
+				"scalingMode": "LOCAL",
+				"shape": {
+					"boxSize": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"circleArc": 360,
+					"circleRadius": 1,
+					"coneAngle": 25,
+					"coneLength": 5,
+					"coneRadius": 1,
+					"edgeLength": 1,
+					"emitFrom": "VOLUME",
+					"enabled": true,
+					"meshModelPath": null,
+					"randomizeDirection": false,
+					"randomizePosition": 0,
+					"sphereRadius": 1,
+					"spherizeDirection": 0,
+					"type": "SPHERE"
+				},
+				"simulationSpace": "LOCAL",
+				"sizeOverLifetime": {
+					"enabled": true,
+					"separateAxes": false,
+					"size": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [
+							{
+								"time": 0,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 1.1
+								}
+							},
+							{
+								"time": 0.49923056,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 1.1
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 0.011111118
+								}
+							}
+						],
+						"curveMin": [],
+						"mode": "CURVE",
+						"multiplier": 1
+					},
+					"sizeX": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"sizeY": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"sizeZ": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					}
+				},
+				"startColor": {
+					"colorMax": {
+						"a": 1,
+						"b": 1,
+						"g": 1,
+						"r": 1
+					},
+					"colorMin": {
+						"a": 1,
+						"b": 1,
+						"g": 1,
+						"r": 1
+					},
+					"gradient": [],
+					"gradientMin": [],
+					"mode": "COLOR"
+				},
+				"startDelay": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startLifetime": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [
+						{
+							"time": 0,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 5.5
+							}
+						},
+						{
+							"time": 1,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 5.5
+							}
+						}
+					],
+					"curveMin": [],
+					"mode": "RANDOM_BETWEEN_TWO_CONSTANTS",
+					"multiplier": 1
+				},
+				"startRotation": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startRotationX": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startRotationY": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startRotationZ": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSize": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [
+						{
+							"time": 0,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 1
+							}
+						},
+						{
+							"time": 1,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 1
+							}
+						}
+					],
+					"curveMin": [],
+					"mode": "CURVE",
+					"multiplier": 0.5
+				},
+				"startSizeX": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSizeY": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSizeZ": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSpeed": {
+					"constantMax": 5,
+					"constantMin": 5,
+					"curve": [
+						{
+							"time": 0,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 5.5
+							}
+						},
+						{
+							"time": 1,
+							"value": {
+								"class": "java.lang.Float",
+								"value": 5.5
+							}
+						}
+					],
+					"curveMin": [],
+					"mode": "CURVE",
+					"multiplier": 1
+				},
+				"subEmitters": {
+					"enabled": true,
+					"entries": [
+						{
+							"emitCount": 0,
+							"probability": 1,
+							"subEmitterObjectId": "Empty1",
+							"trigger": "COLLISION"
+						}
+					]
+				},
+				"textureSheetAnimation": {
+					"animationType": "WHOLE_SHEET",
+					"cycles": 1,
+					"enabled": false,
+					"frameOverTime": {
+						"constantMax": 1,
+						"constantMin": 0,
+						"curve": [
+							{
+								"time": 0,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 1
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 1
+								}
+							}
+						],
+						"curveMin": [
+							{
+								"time": 0,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 0
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 0
+								}
+							}
+						],
+						"mode": "CURVE",
+						"multiplier": 1
+					},
+					"startFrame": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"tilesX": 1,
+					"tilesY": 1
+				},
+				"threeDStartRotation": false,
+				"threeDStartSize": false,
+				"trails": {
+					"colorOverLifetime": {
+						"colorMax": {
+							"a": 1,
+							"b": 1,
+							"g": 1,
+							"r": 1
+						},
+						"colorMin": {
+							"a": 1,
+							"b": 1,
+							"g": 1,
+							"r": 1
+						},
+						"gradient": [],
+						"gradientMin": [],
+						"mode": "COLOR"
+					},
+					"dieWithParticles": false,
+					"enabled": true,
+					"inheritParticleColor": true,
+					"lifetime": 1.2,
+					"minimumVertexDistance": 0.2,
+					"ratio": 1,
+					"textureMode": 0,
+					"widthOverTrail": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [
+							{
+								"time": 0,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 0.06888891
+								}
+							},
+							{
+								"time": 0.528109,
+								"value": {
+									"class": "java.lang.Float",
+									"value": 1.1
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "java.lang.Float",
+									"value": -0.02444446
+								}
+							}
+						],
+						"curveMin": [],
+						"mode": "CURVE",
+						"multiplier": 1
+					},
+					"worldSpace": true
+				},
+				"velocityOverLifetime": {
+					"enabled": false,
+					"orbitalX": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"orbitalY": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"orbitalZ": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"radial": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"space": "LOCAL",
+					"speedModifier": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"x": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"y": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"z": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					}
+				}
+			}
+		],
+		"id": "Empty",
+		"isActive": true,
+		"name": "Empty",
+		"parentId": null,
+		"transform": {
+			"position": {
+				"x": -6.3789196,
+				"y": 21.179176,
+				"z": 0
+			},
+			"rotation": {
+				"w": 1,
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"scale": {
+				"x": 1,
+				"y": 1,
+				"z": 1
+			}
+		}
+	},
+	{
+		"childrenIds": [],
+		"components": [
+			{
+				"class": "org.catrobat.catroid.raptor.RenderComponent",
+				"modelFileName": "primitive:cube"
+			},
+			{
+				"class": "org.catrobat.catroid.raptor.MaterialComponent",
+				"baseColor": {
+					"a": 1,
+					"b": 1,
+					"g": 1,
+					"r": 1
+				},
+				"baseColorTexturePath": null,
+				"emissiveColor": {
+					"a": 1,
+					"b": 0,
+					"g": 0,
+					"r": 0
+				},
+				"emissiveIntensity": 0,
+				"emissiveTexturePath": null,
+				"metallic": 0,
+				"metallicRoughnessTexturePath": null,
+				"normalTexturePath": null,
+				"occlusionTexturePath": null,
+				"roughness": 1,
+				"uvScaleX": 1,
+				"uvScaleY": 1
+			},
+			{
+				"class": "org.catrobat.catroid.raptor.PhysicsComponent",
+				"colliders": [
+					{
+						"centerOffset": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"radius": 0.5,
+						"size": {
+							"x": 50,
+							"y": 50,
+							"z": 50
+						},
+						"type": "BOX"
+					}
+				],
+				"friction": 0.5,
+				"mass": 1,
+				"restitution": 0.1,
+				"shape": "BOX",
+				"state": "STATIC"
+			}
+		],
+		"id": "Cube",
+		"isActive": true,
+		"name": "Cube",
+		"parentId": null,
+		"transform": {
+			"position": {
+				"x": 0,
+				"y": 14.866165,
+				"z": 0
+			},
+			"rotation": {
+				"w": 1,
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"scale": {
+				"x": 0.36120588,
+				"y": 0.1,
+				"z": 0.59967095
+			}
+		}
+	},
+	{
+		"childrenIds": [],
+		"components": [
+			{
+				"class": "org.catrobat.catroid.raptor.RenderComponent",
+				"modelFileName": "primitive:cube"
+			},
+			{
+				"class": "org.catrobat.catroid.raptor.MaterialComponent",
+				"baseColor": {
+					"a": 1,
+					"b": 1,
+					"g": 1,
+					"r": 1
+				},
+				"baseColorTexturePath": null,
+				"emissiveColor": {
+					"a": 1,
+					"b": 0,
+					"g": 0,
+					"r": 0
+				},
+				"emissiveIntensity": 0,
+				"emissiveTexturePath": null,
+				"metallic": 0,
+				"metallicRoughnessTexturePath": null,
+				"normalTexturePath": null,
+				"occlusionTexturePath": null,
+				"roughness": 1,
+				"uvScaleX": 1,
+				"uvScaleY": 1
+			}
+		],
+		"id": "Empty1",
+		"isActive": true,
+		"name": "Empty1",
+		"parentId": null,
+		"transform": {
+			"position": {
+				"x": 19.397491,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"w": 1,
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"scale": {
+				"x": 0.1,
+				"y": 0.1,
+				"z": 0.1
+			}
+		}
+	},
+	{
+		"childrenIds": [],
+		"components": [
+			{
+				"class": "ParticleSystem3D",
+				"collision": {
+					"bounce": 0.5,
+					"dampen": 0,
+					"enabled": true,
+					"lifetimeLoss": 0,
+					"maxCollisionShapes": 256,
+					"minKillSpeed": 0,
+					"mode": "WORLD_PHYSICS",
+					"planes": [],
+					"quality": "HIGH",
+					"radiusScale": 1
+				},
+				"colorOverLifetime": {
+					"color": {
+						"colorMax": {
+							"a": 1,
+							"b": 1,
+							"g": 1,
+							"r": 1
+						},
+						"colorMin": {
+							"a": 1,
+							"b": 1,
+							"g": 1,
+							"r": 1
+						},
+						"gradient": [
+							{
+								"time": 0,
+								"value": {
+									"class": "com.badlogic.gdx.graphics.Color",
+									"a": 1,
+									"b": 1,
+									"g": 1,
+									"r": 1
+								}
+							},
+							{
+								"time": 1,
+								"value": {
+									"class": "com.badlogic.gdx.graphics.Color",
+									"a": 0,
+									"b": 1,
+									"g": 1,
+									"r": 1
+								}
+							}
+						],
+						"gradientMin": [],
+						"mode": "GRADIENT"
+					},
+					"enabled": true
+				},
+				"duration": 5,
+				"emission": {
+					"bursts": [],
+					"enabled": true,
+					"rateOverDistance": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"rateOverTime": {
+						"constantMax": 10,
+						"constantMin": 10,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					}
+				},
+				"flipRotation": 0,
+				"forceOverLifetime": {
+					"enabled": false,
+					"space": "WORLD",
+					"x": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"y": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"z": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					}
+				},
+				"gravityModifier": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"isPlaying": true,
+				"looping": true,
+				"maxParticles": 1000,
+				"noise": {
+					"damping": true,
+					"enabled": false,
+					"frequency": 0.5,
+					"octaves": 1,
+					"remapCurve": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"remapEnabled": false,
+					"scrollSpeed": 0,
+					"separateAxes": false,
+					"strength": 1,
+					"strengthX": 1,
+					"strengthY": 1,
+					"strengthZ": 1
+				},
+				"prewarm": false,
+				"randomSeed": 0,
+				"renderer": {
+					"castShadows": false,
+					"isAdditive": false,
+					"lengthScale": 2,
+					"maxParticleSize": 0.5,
+					"meshPath": null,
+					"minParticleSize": 0,
+					"receiveShadows": false,
+					"renderMode": "BILLBOARD",
+					"sortMode": 1,
+					"speedScale": 0,
+					"texturePath": null
+				},
+				"rotationOverLifetime": {
+					"angularVelocity": {
+						"constantMax": 45,
+						"constantMin": 45,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"angularVelocityX": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"angularVelocityY": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"angularVelocityZ": {
+						"constantMax": 45,
+						"constantMin": 45,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"enabled": false,
+					"separateAxes": false
+				},
+				"scalingMode": "LOCAL",
+				"shape": {
+					"boxSize": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					},
+					"circleArc": 360,
+					"circleRadius": 1,
+					"coneAngle": 25,
+					"coneLength": 5,
+					"coneRadius": 1,
+					"edgeLength": 1,
+					"emitFrom": "VOLUME",
+					"enabled": true,
+					"meshModelPath": null,
+					"randomizeDirection": false,
+					"randomizePosition": 0,
+					"sphereRadius": 1,
+					"spherizeDirection": 0,
+					"type": "CONE"
+				},
+				"simulationSpace": "LOCAL",
+				"sizeOverLifetime": {
+					"enabled": false,
+					"separateAxes": false,
+					"size": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"sizeX": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"sizeY": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"sizeZ": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					}
+				},
+				"startColor": {
+					"colorMax": {
+						"a": 1,
+						"b": 1,
+						"g": 1,
+						"r": 1
+					},
+					"colorMin": {
+						"a": 1,
+						"b": 1,
+						"g": 1,
+						"r": 1
+					},
+					"gradient": [],
+					"gradientMin": [],
+					"mode": "COLOR"
+				},
+				"startDelay": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startLifetime": {
+					"constantMax": 2,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "RANDOM_BETWEEN_TWO_CONSTANTS",
+					"multiplier": 1
+				},
+				"startRotation": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startRotationX": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startRotationY": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startRotationZ": {
+					"constantMax": 0,
+					"constantMin": 0,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSize": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSizeX": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSizeY": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSizeZ": {
+					"constantMax": 1,
+					"constantMin": 1,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"startSpeed": {
+					"constantMax": 5,
+					"constantMin": 5,
+					"curve": [],
+					"curveMin": [],
+					"mode": "CONSTANT",
+					"multiplier": 1
+				},
+				"subEmitters": {
+					"enabled": true,
+					"entries": [
+						{
+							"emitCount": 10,
+							"probability": 1,
+							"subEmitterObjectId": "Empty",
+							"trigger": "COLLISION"
+						}
+					]
+				},
+				"textureSheetAnimation": {
+					"animationType": "WHOLE_SHEET",
+					"cycles": 1,
+					"enabled": false,
+					"frameOverTime": {
+						"constantMax": 1,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "RANDOM_BETWEEN_TWO_CONSTANTS",
+						"multiplier": 1
+					},
+					"startFrame": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"tilesX": 1,
+					"tilesY": 1
+				},
+				"threeDStartRotation": false,
+				"threeDStartSize": false,
+				"trails": {
+					"colorOverLifetime": {
+						"colorMax": {
+							"a": 1,
+							"b": 1,
+							"g": 1,
+							"r": 1
+						},
+						"colorMin": {
+							"a": 1,
+							"b": 1,
+							"g": 1,
+							"r": 1
+						},
+						"gradient": [],
+						"gradientMin": [],
+						"mode": "COLOR"
+					},
+					"dieWithParticles": true,
+					"enabled": false,
+					"inheritParticleColor": true,
+					"lifetime": 1,
+					"minimumVertexDistance": 0.2,
+					"ratio": 1,
+					"textureMode": 0,
+					"widthOverTrail": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"worldSpace": false
+				},
+				"velocityOverLifetime": {
+					"enabled": false,
+					"orbitalX": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"orbitalY": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"orbitalZ": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"radial": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"space": "LOCAL",
+					"speedModifier": {
+						"constantMax": 1,
+						"constantMin": 1,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"x": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"y": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					},
+					"z": {
+						"constantMax": 0,
+						"constantMin": 0,
+						"curve": [],
+						"curveMin": [],
+						"mode": "CONSTANT",
+						"multiplier": 1
+					}
+				}
+			}
+		],
+		"id": "Empty (1)",
+		"isActive": true,
+		"name": "Empty (1)",
+		"parentId": null,
+		"transform": {
+			"position": {
+				"x": 9.086862,
+				"y": 2.63455,
+				"z": 0
+			},
+			"rotation": {
+				"w": 1,
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"scale": {
+				"x": 1,
+				"y": 1,
+				"z": 1
+			}
+		}
+	}
+],
+"renderSettings": {
+	"numBones": 110,
+	"numDirectionalLights": 1,
+	"numPointLights": 5,
+	"numSpotLights": 2
+},
+"shadowResolution": 2048,
+"shadowSize": 100,
+"skyB": 0.3,
+"skyG": 0.2,
+"skyR": 0.1,
+"skyboxPath": null,
+"useCSM": false
+}
